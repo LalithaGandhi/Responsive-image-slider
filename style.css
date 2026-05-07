@@ -1,0 +1,94 @@
+/* ===== Page Styling ===== */
+body {
+  margin: 0;
+  padding: 0;
+  background: #111;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== Slider Container ===== */
+.slider-container {
+  width: 90%;
+  max-width: 700px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255,255,255,0.2);
+  background:#000;/**/
+}
+
+/* ===== Slider Image ===== */
+.slider-container img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  transition: opacity 0.5s ease-in-out;
+  display:block/**/
+}
+/*====caption text====*/
+.caption-text{
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: transparent;
+  color: #fff;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 20px;
+  text-align: center;
+  pointer-events: none;
+}
+/* ===== Navigation Buttons ===== */
+.nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  font-size: 22px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.prev {
+  left: 12px;
+}
+
+.next {
+  right: 12px;
+}
+
+.nav-btn:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+/* ===== Indicator ===== */
+.indicator {
+  position: absolute;
+  bottom: 10px;
+  right: 15px;
+  background: rgba(0,0,0,0.6);
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 600px) {
+  .slider-container img {
+    height: 250px;
+  }
+
+  .nav-btn {
+    padding: 8px 12px;
+    font-size: 18px;
+  }
+}

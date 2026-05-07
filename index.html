@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image Slider</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ✅ Slider Container -->
+  <div class="slider-container">
+
+    <!-- ✅ Image Display Area -->
+    <img id="sliderImage" src="" alt="Slider Image">
+    <p id="caption" class="caption-text"></p>
+    <!-- ✅ Navigation Buttons -->
+    <button class="nav-btn prev" onclick="prevImage()">❮</button>
+    <button class="nav-btn next" onclick="nextImage()">❯</button>
+
+    <!-- ✅ Indicator -->
+    <div class="indicator" id="indicator"></div>
+
+  </div>
+
+  <!-- Link JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
